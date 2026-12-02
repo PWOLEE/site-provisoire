@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pwolee Digital Services — Anta, la gestion multi-sites qui fonctionne sans internet</title>
+  <meta name="description" content="Pwolee Digital Services conçoit Anta, un logiciel de gestion multi-sites (caisse, stock, facturation) qui continue de fonctionner quand internet coupe. Entreprise camerounaise.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:title" content="Pwolee Digital Services">
+  <meta property="og:description" content="Anta : caisse, stock et facturation sur chaque site, même sans internet.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pwolee.com/">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --fg: #22180f;
+      --surface: #f3efe8;
+      --primary: #7e4f25;
+      --primary-hover: #66401d;
+      --gold-soft: #c99e67;
+      --muted: #6e6258;
+      --border: #e6e0d6;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 28px 0; border-bottom: 1px solid var(--border); }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    header img { height: 44px; width: auto; display: block; }
+    header a.mail { color: var(--primary); text-decoration: none; font-weight: 600; font-size: .95rem; }
+    header a.mail:hover { text-decoration: underline; }
+
+    .hero { padding: 72px 0 56px; }
+    .eyebrow {
+      display: inline-block; font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+      color: var(--primary); background: var(--surface); border: 1px solid var(--border);
+      padding: 4px 12px; border-radius: 999px; margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.15; margin: 0 0 20px; letter-spacing: -.02em; max-width: 18ch; }
+    .lead { font-size: 1.15rem; color: var(--muted); max-width: 60ch; margin: 0 0 32px; }
+    .btn {
+      display: inline-block; background: var(--primary); color: #fbfaf7; text-decoration: none;
+      padding: 12px 22px; border-radius: 10px; font-weight: 600;
+    }
+    .btn:hover { background: var(--primary-hover); }
+
+    section.anta { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 56px 0; }
+    .anta-head { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+    .anta-head img { height: 56px; width: auto; }
+    .anta-head p { margin: 0; color: var(--muted); max-width: 52ch; }
+    ol.steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); counter-reset: s; }
+    ol.steps li { background: var(--bg); border: 1px solid var(--border); border-radius: 14px; padding: 20px; counter-increment: s; }
+    ol.steps li::before {
+      content: counter(s); display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+      background: var(--primary); color: #fbfaf7; font-weight: 700; font-size: .9rem; margin-bottom: 10px;
+    }
+    ol.steps h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    ol.steps p { margin: 0; color: var(--muted); font-size: .95rem; }
+
+    section.status { padding: 56px 0; }
+    section.status h2 { font-size: 1.5rem; margin: 0 0 12px; }
+    section.status p { color: var(--muted); max-width: 62ch; margin: 0 0 12px; }
+    .en { margin-top: 28px; padding-top: 20px; border-top: 1px dashed var(--border); font-size: .95rem; }
+
+    footer { border-top: 1px solid var(--border); padding: 32px 0 48px; font-size: .88rem; color: var(--muted); }
+    footer h2 { font-size: .95rem; color: var(--fg); margin: 0 0 8px; }
+    footer p { margin: 0 0 6px; }
+    footer a, section.status a { color: var(--primary); }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold-soft); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <picture>
+        <source srcset="brand/pwolee-logo.webp" type="image/webp">
+        <img src="brand/pwolee-logo.png" alt="Pwolee Digital Services" width="269" height="96">
+      </picture>
+      <a class="mail" href="mailto:contact@pwolee.com">contact@pwolee.com</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow">Phase pilote en cours</span>
+        <h1>La gestion de vos sites continue, même quand internet coupe.</h1>
+        <p class="lead">
+          Pwolee Digital Services est une entreprise camerounaise. Nous concevons <strong>Anta</strong>,
+          un logiciel de gestion multi-sites (caisse, stock et facturation) pensé pour les entreprises
+          qui ont plusieurs points de vente et une connexion qui n'est pas toujours au rendez-vous.
+        </p>
+        <a class="btn" href="mailto:contact@pwolee.com?subject=Anta%20-%20demande%20d'information">Nous écrire</a>
+      </div>
+    </section>
+
+    <section class="anta" aria-labelledby="anta-titre">
+      <div class="wrap">
+        <div class="anta-head">
+          <picture>
+            <source srcset="brand/anta-logo.webp" type="image/webp">
+            <img src="brand/anta-logo.png" alt="Anta" width="521" height="240">
+          </picture>
+          <p id="anta-titre">Chaque site travaille en local, la direction voit tous les sites au même endroit.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Chaque site travaille en local</h3>
+            <p>Caisse, stock et factures fonctionnent sur place, avec ou sans connexion.</p>
+          </li>
+          <li>
+            <h3>Internet coupe, l'activité continue</h3>
+            <p>Les opérations sont enregistrées normalement et mises en file d'attente, dans l'ordre.</p>
+          </li>
+          <li>
+            <h3>Le réseau revient, tout remonte</h3>
+            <p>Le siège reçoit chaque document une seule fois, et les prix fixés au siège redescendent sur chaque site.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="status">
+      <div class="wrap">
+        <h2>Où en sommes-nous ?</h2>
+        <p>
+          Anta est actuellement en phase pilote auprès d'un premier client. Notre site complet arrive prochainement.
+          En attendant, pour une démonstration ou une question, écrivez-nous à
+          <a href="mailto:contact@pwolee.com">contact@pwolee.com</a>.
+        </p>
+        <p class="en" lang="en">
+          <strong>In English:</strong> Pwolee Digital Services is a Cameroonian company building Anta, a multi-site
+          management system (point of sale, inventory, invoicing) that keeps working when the internet goes down.
+          Anta is currently in a pilot phase. Contact: <a href="mailto:contact@pwolee.com">contact@pwolee.com</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <h2>Informations légales</h2>
+      <p>Pwolee Digital Services, établissement immatriculé au Cameroun, RCCM n° CM-DLA-02-2026-A10-01467, NUI PO48918366859E</p>
+      <p>Responsable de la publication : Thierry Nenkam. Contact : <a href="mailto:contact@pwolee.com">contact@pwolee.com</a></p>
+      <p>Hébergement : GitHub Pages, GitHub, Inc.</p>
+      <p>Ce site ne dépose aucun cookie, n'utilise aucun outil de mesure d'audience et ne contient aucun formulaire. Comme tout hébergeur, GitHub peut conserver des journaux techniques de connexion.</p>
+      <p>© 2026 Pwolee Digital Services</p>
+    </div>
+  </footer>
+</body>
+</html>
